@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FY27 APAC Public Sector Infra &amp; PaaS Cloud RFP Scanner</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1f1a17;
+      --muted: #665f5a;
+      --line: #d9d3cc;
+      --soft: #f6f4f1;
+      --panel: #fffefa;
+      --accent: #c74634;
+      --charcoal: #241f1a;
+      --charcoal-soft: #312d2a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--soft);
+      color: var(--ink);
+      font-family: "Oracle Sans", "Helvetica Neue", Arial, Helvetica, sans-serif;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+    header {
+      background: var(--charcoal);
+      border-bottom: 6px solid var(--accent);
+      color: #fff;
+      min-height: 184px;
+      padding: 24px 190px 30px 32px;
+      position: relative;
+    }
+    header h1 { font-size: 30px; font-weight: 600; line-height: 1.15; margin: 0 0 8px; }
+    header p { color: #d8d1ca; margin: 0; max-width: 1060px; }
+    main { margin: 0 auto; max-width: 1240px; padding: 28px 24px; }
+    section {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-left: 5px solid var(--accent);
+      margin-bottom: 20px;
+      padding: 22px;
+    }
+    table { background: #fff; border-collapse: collapse; table-layout: fixed; width: 100%; }
+    th, td { border-bottom: 1px solid var(--line); padding: 11px 10px; text-align: left; vertical-align: top; word-break: break-word; }
+    th { background: var(--charcoal-soft); color: #fff; font-size: 12px; font-weight: 600; text-transform: uppercase; }
+    .kpi-strip { background: transparent; border: 0; display: grid; gap: 14px; grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 0; }
+    .kpi-tile { background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--accent); min-height: 118px; padding: 18px 20px; }
+    .kpi-value { display: block; font-size: 38px; font-weight: 700; line-height: 1; margin-bottom: 10px; }
+    .kpi-label { color: var(--muted); display: block; font-size: 13px; font-weight: 700; text-transform: uppercase; }
+    .visit-counter { color: #fff; position: absolute; right: 28px; top: 114px; width: 118px; }
+    .visit-counter-row { border-left: 2px solid var(--accent); padding-left: 8px; }
+    .visit-counter-label { color: #c9c1bb; display: block; font-size: 10px; font-weight: 700; text-transform: uppercase; }
+    .visit-counter-value { color: #fff; display: block; font-size: 17px; font-weight: 700; margin-top: 2px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FY27 APAC Public Sector Infra &amp; PaaS Cloud RFP Scanner</h1>
+    <p>Scanner runs Daily at 10 am IST. Provides AI Driven OCI Fitment Score. Provides FY27 Sales Play tagging. Retains history in OCI AI Database. Sorted by Date of Release of RFP.</p>
+    <div class="visit-counter" id="visit-counter" aria-label="Visit counter" aria-live="polite">
+      <div class="visit-counter-row">
+        <span class="visit-counter-label">Visits</span>
+        <strong class="visit-counter-value" id="visit-count-value">--</strong>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="kpi-strip" aria-label="Scan KPIs">
+      <div class="kpi-tile"><span class="kpi-value">0</span><span class="kpi-label">Number of RFPs Found</span></div>
+      <div class="kpi-tile"><span class="kpi-value">0</span><span class="kpi-label">Number of Countries Scanned</span></div>
+      <div class="kpi-tile"><span class="kpi-value">0</span><span class="kpi-label">Number of Industries Scanned</span></div>
+      <div class="kpi-tile"><span class="kpi-value">0</span><span class="kpi-label">Number of Sites Scanned</span></div>
+      <div class="kpi-tile"><span class="kpi-value">0</span><span class="kpi-label">Number of Days Scanned</span></div>
+    </section>
+    <section>
+      <h2>Confirmed RFP/RFI/ITB/RFQ/BID/RA/Negotiated Procurement Matches</h2>
+      <table id="confirmed-matches-table">
+        <thead>
+          <tr>
+            <th>No.</th><th>Region</th><th>Market</th><th>Industry</th><th>Agency</th><th>Govt body type</th><th>Notice</th><th>Type</th><th>Released</th><th>Due date</th><th>OCI fitment score</th><th>Sales play fit</th><th>Cloud infrastructure fit</th>
+          </tr>
+        </thead>
+        <tbody>
+        </tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Regional Coverage</h2>
+      <table>
+        <thead><tr><th>Region</th><th>Countries Scanned</th><th>Countries not scanned</th><th>Result</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Notes</h2>
+      <h3>Scope and Inclusion Decisions</h3>
+      <ul></ul>
+    </section>
+  </main>
+</body>
+</html>

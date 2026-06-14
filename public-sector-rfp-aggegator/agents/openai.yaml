@@ -1,0 +1,4 @@
+interface:
+  display_name: "Public-Sector-RFP-Aggegator"
+  short_description: "APAC public-sector cloud RFP scanner"
+  default_prompt: "Use $public-sector-rfp-aggegator to refresh and publish the APAC public-sector cloud infrastructure RFP scanner."

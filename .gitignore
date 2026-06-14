@@ -1,0 +1,8 @@
+.venv/
+wallets/
+.env
+*.log
+__pycache__/
+*.pyc
+reports/*.tmp
+.DS_Store
